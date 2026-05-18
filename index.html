@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>???</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="header">
+      <h1>???</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">??</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">??</span>
+          <span id="high-score" class="value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="canvas-container">
+        <canvas id="game-canvas" width="400" height="400"></canvas>
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-content">
+            <h2 id="overlay-title">????</h2>
+            <p id="overlay-message">?????????</p>
+            <button id="start-btn" class="btn">????</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="controls-panel">
+        <section class="panel-section">
+          <h3>??</h3>
+          <ul class="controls-list">
+            <li><kbd>?</kbd><kbd>?</kbd><kbd>?</kbd><kbd>?</kbd> ? <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ??</li>
+            <li><kbd>??</kbd> ?? / ??</li>
+            <li><kbd>R</kbd> ????</li>
+          </ul>
+        </section>
+        <section class="panel-section food-legend">
+          <h3>??</h3>
+          <ul class="food-list">
+            <li><span class="food-icon food-apple"></span> ??? +10</li>
+            <li><span class="food-icon food-cheese"></span> ??? +10</li>
+            <li><span class="food-icon food-star"></span> ??? +15</li>
+            <li><span class="food-icon food-berry"></span> ??? +10 ? ????? + ?? 30 ?</li>
+          </ul>
+          <p class="food-hint">??????????????????? 30 ?</p>
+        </section>
+        <section class="panel-section mobile-only">
+          <h3>??</h3>
+          <p>??????????</p>
+        </section>
+        <div class="mobile-pad" aria-hidden="true">
+          <button type="button" class="pad-btn" data-dir="up">?</button>
+          <div class="pad-row">
+            <button type="button" class="pad-btn" data-dir="left">?</button>
+            <button type="button" class="pad-btn" data-dir="down">?</button>
+            <button type="button" class="pad-btn" data-dir="right">?</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span id="speed-label">??: ??</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
